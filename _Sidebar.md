@@ -19,7 +19,7 @@
 
 # 公式リンク
 
- [厚生労働省の解説ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html)
+ [厚生労働省の解説ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html){:target="_blank"}
 
 
 
