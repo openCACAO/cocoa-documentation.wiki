@@ -28,6 +28,8 @@
 
 ## 各国のオープンソース
 
+* ドイツ [Corona\-Warn\-App](https://github.com/corona-warn-app/)
+* フランス [StopCovid](https://gitlab.inria.fr/stopcovid19)
 ## 日本の感染症対策サイト
 
 ## 海外の感染症対策サイト
