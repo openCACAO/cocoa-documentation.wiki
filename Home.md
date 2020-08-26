@@ -34,7 +34,7 @@
 
 ## 日本の感染症対策サイト
 
-感染状況や最新のデータの確認などができます。
+感染状況や最新のデータの確認などができます。データの扱いは、各ページの注意事項をご覧ください。
 
 ### 有志による運営
 
@@ -53,5 +53,6 @@
 * アメリカのジョンズ・ホプキンス大学 [Johns Hopkins Coronavirus Resource Center](https://coronavirus.jhu.edu/us-map)
 * [コロナウイルス（COVID\-19） \- Google ニュース](https://news.google.com/covid19/map?hl=ja&gl=JP&ceid=JP%3Aja)
 
+* Apple による移動量データ [COVID‑19 \- Mobility Trends Reports \- Apple](https://covid19.apple.com/mobility)
 
 
