@@ -34,9 +34,19 @@
 
 ## 日本の感染症対策サイト
 
+感染状況や最新のデータの取得などに利用できます。
+
+### 有志による運営
+
 * [東京都 新型コロナウイルス感染症対策サイト](https://stopcovid19.metro.tokyo.lg.jp/)
 * [大阪府 新型コロナウイルス感染症対策サイト](https://covid19-osaka.info/)
 * [愛知県 新型コロナウイルス感染症対策サイト](https://stopcovid19.code4.nagoya/)
+
+### そのほかの運営
+
+* [新型コロナウイルス 国内感染の状況](https://toyokeizai.net/sp/visual/tko/covid19/)
+* [特設サイト 新型コロナウイルス 感染者数やNHK最新ニュース｜NHK](https://www3.nhk.or.jp/news/special/coronavirus/)
+
 
 ## 海外の感染症対策サイト
 
