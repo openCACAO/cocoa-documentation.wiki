@@ -36,3 +36,9 @@
 - [Swift版COCOA](https://github.com/watanabetoshinori/Covid19Radar/tree/NativeSwift) by [Watanabe Toshinori](https://github.com/watanabetoshinori)さん
 
   - [接触確認アプリをSwiftに移植する その2](https://recommended.qrunch.io/entries/pZxriCLQctTHpGDl)
+
+## 統計関係
+
+- [接触確認アプリ（COCOA-App）の利用状況について](https://datastudio.google.com/u/0/reporting/f9081247-b6d3-48b8-a6e2-82d3b0b018ce/page/EczbB) by [うなぎたん。](https://twitter.com/unagitantan)さん
+
+  - COCOAのダウンロード及び陽性登録数の推移
