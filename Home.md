@@ -38,9 +38,10 @@
 * [大阪府 新型コロナウイルス感染症対策サイト](https://covid19-osaka.info/)
 * [愛知県 新型コロナウイルス感染症対策サイト](https://stopcovid19.code4.nagoya/)
 
-
 ## 海外の感染症対策サイト
 
+* アメリカのジョンズ・ホプキンス大学 [Johns Hopkins Coronavirus Resource Center](https://coronavirus.jhu.edu/us-map)
+* [コロナウイルス（COVID\-19） \- Google ニュース](https://news.google.com/covid19/map?hl=ja&gl=JP&ceid=JP%3Aja)
 
 
 
