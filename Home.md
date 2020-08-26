@@ -30,7 +30,14 @@
 
 * ドイツ [Corona\-Warn\-App](https://github.com/corona-warn-app/)
 * フランス [StopCovid](https://gitlab.inria.fr/stopcovid19)
+
+
 ## 日本の感染症対策サイト
+
+* [東京都 新型コロナウイルス感染症対策サイト](https://stopcovid19.metro.tokyo.lg.jp/)
+* [大阪府 新型コロナウイルス感染症対策サイト](https://covid19-osaka.info/)
+* [愛知県 新型コロナウイルス感染症対策サイト](https://stopcovid19.code4.nagoya/)
+
 
 ## 海外の感染症対策サイト
 
