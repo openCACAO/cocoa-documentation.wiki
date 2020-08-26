@@ -18,6 +18,8 @@
 
  [COCOA年表](COCOA年表)
 
+ [メディアやブログでの報道](メディアやブログでの報道)
+
 ## 公式リンク
 
  [厚生労働省の解説ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html)
