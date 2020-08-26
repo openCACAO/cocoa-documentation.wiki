@@ -34,7 +34,7 @@
 
 ## 日本の感染症対策サイト
 
-感染状況や最新のデータの取得などに利用できます。
+感染状況や最新のデータの確認などができます。
 
 ### 有志による運営
 
@@ -46,7 +46,7 @@
 
 * [新型コロナウイルス 国内感染の状況](https://toyokeizai.net/sp/visual/tko/covid19/)
 * [特設サイト 新型コロナウイルス 感染者数やNHK最新ニュース｜NHK](https://www3.nhk.or.jp/news/special/coronavirus/)
-
+* 横断的ICU情報探索システムによるデータ [COVID\-19 重症患者状況](https://crisis.ecmonet.jp/)
 
 ## 海外の感染症対策サイト
 
