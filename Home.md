@@ -23,6 +23,7 @@
 >*  [資料１： 接触確認アプリ及び関連システム仕様書](https://cio.go.jp/sites/default/files/uploads/documents/techteam_20200526_01.pdf)
 >* [資料２： 「接触確認アプリ及び関連システム仕様書」に対するプライバシー 及びセキュリティ上の評価及びシステム運用留意事項](https://cio.go.jp/sites/default/files/uploads/documents/techteam_20200526_02.pdf)
 ## 接触確認アプリの資料
+* [Apple Developer Documentation Exposure Notification(英語)](https://developer.apple.com/documentation/exposurenotification)
 
 ## 各国の接触確認アプリ
 
@@ -35,6 +36,9 @@
 ## 日本の感染症対策サイト
 
 感染状況や最新のデータの確認などができます。データの扱いは、各ページの注意事項をご覧ください。
+
+### 公的機関
+* [厚生労働省　新型コロナウイルス感染症について](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000164708_00001.html)
 
 ### 有志による運営
 
