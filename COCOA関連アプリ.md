@@ -30,6 +30,11 @@
 
   - https://recommended.qrunch.io/entries/UX02CASVQbDUm9ap
 
+- [(iOS)接触日をHash値より検索するサイト](https://cacaotest.sakura.ne.jp/) by [えじもじゃ](https://twitter.com/edisonMJsss)さん
+
+  - iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録に一致したキーがある場合、HASH値から接触日を特定できるサイトです。
+
+
 
 ## Alternative COCOA
 
