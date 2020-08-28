@@ -30,6 +30,15 @@
 
   - https://recommended.qrunch.io/entries/UX02CASVQbDUm9ap
 
+- [(iOS)接触日をHash値より検索するサイト(非公式)](https://cacaotest.sakura.ne.jp/) by [えじもじゃ](https://twitter.com/edisonMJsss)さん
+
+  - iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録にあるHASH値から接触日を検索することができます。
+
+  - HASH値と接触日の特定コードロジック：　https://github.com/openCACAO/cocoa-ios-date-identification
+
+- [tek-aggregate](https://github.com/sumo-sumo/sumo-rep) by [すも](https://twitter.com/SumoManned)
+
+  - COCOAが定期的にダウンロードするTemporaryExposureKeys(TEK)の集計をするプログラムです。
 
 ## Alternative COCOA
 
@@ -42,3 +51,7 @@
 - [接触確認アプリ（COCOA-App）の利用状況について](https://datastudio.google.com/u/0/reporting/f9081247-b6d3-48b8-a6e2-82d3b0b018ce/page/EczbB) by [うなぎたん。](https://twitter.com/unagitantan)さん
 
   - COCOAのダウンロード及び陽性登録数の推移
+
+- [Cocoa daily report(informal)](https://datastudio.google.com/reporting/6defc800-46b6-4df7-8a56-e8193fd84d56) by [すも](https://twitter.com/SumoManned)
+
+  - tek-aggregateで集計したデータのグラフ化
