@@ -30,6 +30,8 @@
 
 ## 各国の接触確認アプリ
 
+- [Exposure Notification \- Wikipedia](https://en.wikipedia.org/wiki/Exposure_Notification#cite_note-77)
+
 ## 各国のオープンソース
 
 * ドイツ [Corona\-Warn\-App](https://github.com/corona-warn-app/)
