@@ -50,6 +50,8 @@
 * [東京都 新型コロナウイルス感染症対策サイト](https://stopcovid19.metro.tokyo.lg.jp/)
 * [大阪府 新型コロナウイルス感染症対策サイト](https://covid19-osaka.info/)
 * [愛知県 新型コロナウイルス感染症対策サイト](https://stopcovid19.code4.nagoya/)
+* [北海道 新型コロナウイルス感染症対策サイト](https://stopcovid19.hokkaido.dev/)
+
 * StopCovid19 のリンク集 [StopCovid19 全国版](https://stopcovid19.code4japan.org/)
 
 ### そのほかの運営
