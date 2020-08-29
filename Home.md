@@ -62,5 +62,5 @@
 * アメリカのジョンズ・ホプキンス大学 [Johns Hopkins Coronavirus Resource Center](https://coronavirus.jhu.edu/us-map)
 * [コロナウイルス（COVID\-19） \- Google ニュース](https://news.google.com/covid19/map?hl=ja&gl=JP&ceid=JP%3Aja)
 * Apple による移動量データ [COVID‑19 \- Mobility Trends Reports \- Apple](https://covid19.apple.com/mobility)
-
+* Global research on coronavirus disease (COVID-19) 研究論文を探す https://www.who.int/emergencies/diseases/novel-coronavirus-2019/global-research-on-novel-coronavirus-2019-ncov
 
