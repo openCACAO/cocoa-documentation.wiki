@@ -10,8 +10,11 @@
 :----:|----|----
 |2020-03-28|[この日にCOVID-19Raderの最初のコミットが行われる](https://github.com/Covid-19Radar/Covid19Radar/commit/35ce10d6de8c24737db520f1370f4fffcde5f510)||
 |2020-04-06|新型コロナウイルス感染症対策テックチーム[第1回会合(キックオフ会議)](https://cio.go.jp/techteam_kickoff)<br><br> * 日本マイクロソフトやCode for Japan含めたITや通信各社も参加し、平内閣府副大臣より官民連携のプロジェクトが要請された||
+|2020-04-09|オンラインイベント[オープンソースで開発が進む濃厚接触確認アプリのテスター求む！](https://power-covid19.connpass.com/event/172809/)connpass上にて参加者募集開始||
 |2020-04-10||[AppleとGoogleが接触確認アプリ向けAPIの共同提供すると発表](https://www.bloomberg.co.jp/news/articles/2020-04-10/Q8L0VJT1UM1101)|
+|2020-04-10|オンラインイベント[ ~~オープンソースで開発が進む濃厚接触確認アプリのテスター求む！~~ ](https://power-covid19.connpass.com/event/172809/)開催延期となる||
 |2020-04-15|[Code for Japanがコンタクト・トレーシング・アプリの開発を表明](https://prtimes.jp/main/html/rd/p/000000008.000039198.html)||
+|2020-04-17|オンラインイベント[オープンソースで開発が進む濃厚接触確認アプリのテスター求む！](https://power-covid19.connpass.com/event/172809/) 開催される<br><br>* プレゼン資料[【COVID対策エンジニア】COVID19Radar-行動変容アプリ_テスター募集](https://www.slideshare.net/KristinaYasuda/covidcovid19radar) <br>* togetterまとめ[オープンソースで開発が進む濃厚接触確認アプリのテスター求む！ まとめ](https://togetter.com/li/1495232)||
 |2020-04-21|新型コロナウイルス感染症対策テックチーム[第2回会合](https://cio.go.jp/node/2602)<br><br> * シンガポールの Protect Togetherアプリの日本版についてCode for Japanでの開発が紹介され、コンタクトトレーシングアプリの早期実装が求められる||
 |2020-04-28||[ドイツ政府がApple/Google方式を採用したとの報道](https://news.yahoo.co.jp/articles/047f74fd6b5d9dab70670033d93834a4981f6b76)|
 |2020-04-30||[US XamarinチームがAppleとGoogleのEN APIをサポートしたXamarin用パッケージXamarin.ExposureNotificationを初コミット](https://github.com/xamarin/ExposureNotification.Sample/commit/61c1abf1f28140e188a61ec8adccd0513aa74b70)|
