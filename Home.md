@@ -25,6 +25,8 @@
 ## 接触確認アプリの資料
 * [Apple Developer Documentation Exposure Notification(英語)](https://developer.apple.com/documentation/exposurenotification)
 
+* Xamarin [Exposure Notificationのgithub](https://github.com/xamarin/ExposureNotification.Sample)
+
 ## 各国の接触確認アプリ
 
 ## 各国のオープンソース
