@@ -14,7 +14,9 @@
 |2020-04-15|[Code for Japanがコンタクト・トレーシング・アプリの開発を表明](https://prtimes.jp/main/html/rd/p/000000008.000039198.html)||
 |2020-04-21|新型コロナウイルス感染症対策テックチーム[第2回会合](https://cio.go.jp/node/2602)<br><br> * シンガポールの Protect Togetherアプリの日本版についてCode for Japanでの開発が紹介され、コンタクトトレーシングアプリの早期実装が求められる||
 |2020-04-28||[ドイツ政府がApple/Google方式を採用したとの報道](https://news.yahoo.co.jp/articles/047f74fd6b5d9dab70670033d93834a4981f6b76)|
+|2020-04-30||[US XamarinチームがAppleとGoogleのEN APIをサポートしたXamarin用パッケージXamarin.ExposureNotificationを初コミット](https://github.com/xamarin/ExposureNotification.Sample/commit/61c1abf1f28140e188a61ec8adccd0513aa74b70)|
 |2020-05-05|[COVID-19RaderがExposure Notification APIへの対応コードをコミット](https://github.com/Covid-19Radar/Covid19Radar/commit/d21722d3a30ac07754036410433c4023e4c2c250)||
+|2020-05-06||[US Xamarinチームによるブログ記事 『Exposure Notification API Support for Xamarin Apps』が公開される](https://devblogs.microsoft.com/xamarin/contact-tracing-exposure-notification-api/)|
 |2020-05-08|新型コロナウイルス感染症対策テックチーム[第3回会合](https://cio.go.jp/node/2604)<br><br> * この場で接触確認アプリ開発は民間主導から移管し厚労省所管として進めることが正式に決定される||
 |2020-05-09|[第１回 接触確認アプリに関する有識者検討会合](https://cio.go.jp/node/2605)||
 |2020-05-17|[第２回 接触確認アプリに関する有識者検討会合](https://cio.go.jp/node/2612)||
