@@ -16,7 +16,7 @@
   
    - COCOAがCOVID-19Raderより派生しているなら[Mozilla Public License](https://ja.wikipedia.org/wiki/Mozilla_Public_License)の規定によりCOCOA自信もOSSとして公開されなければならず、ライセンス違反
 
-   - 同様に、厚労省公式シンボルマークがオープンソースプロジェクトのライセンス下に公開されているのは何故か [iOS](https://github.com/Covid-19Radar/Covid19Radar/tree/master/Covid19Radar/Covid19Radar.iOS/Resources) [Andoid](https://github.com/Covid-19Radar/Covid19Radar/tree/master/Covid19Radar/Covid19Radar.Android/Resources)
+   - 同様に、厚労省公式シンボルマークがオープンソースプロジェクトのライセンス下に公開されているのは何故か [iOS](https://github.com/Covid-19Radar/Covid19Radar/tree/master/Covid19Radar/Covid19Radar.iOS/Resources) [Android](https://github.com/Covid-19Radar/Covid19Radar/tree/master/Covid19Radar/Covid19Radar.Android/Resources)
 
 4. COCOA開発を厚労省より受託したパーソルプロセス&テクノロジーからの日本マイクロソフトとフィクサーの2社への再委託後の状況が不透明
 
