@@ -22,6 +22,8 @@
 |2020-05-06||[US Xamarinチームによるブログ記事 『Exposure Notification API Support for Xamarin Apps』が公開される](https://devblogs.microsoft.com/xamarin/contact-tracing-exposure-notification-api/)|
 |2020-05-08|新型コロナウイルス感染症対策テックチーム[第3回会合](https://cio.go.jp/node/2604)<br><br> * この場で接触確認アプリ開発は民間主導から移管し厚労省所管として進めることが正式に決定される||
 |2020-05-09|[第１回 接触確認アプリに関する有識者検討会合](https://cio.go.jp/node/2605)||
+|2020-05-11|Code for Japanより[「接触確認アプリに関する知見共有と提言、オンライン勉強会開催のご案内」](https://note.com/hal_sk/n/n0e05f3482d28)というプレスリリースが出る||
+|2020-05-13|Code for Japan主催のオンライン勉強会[「接触確認アプリ勉強会」](https://www.code4japan.org/news/20200513-event)が開催される||
 |2020-05-17|[第２回 接触確認アプリに関する有識者検討会合](https://cio.go.jp/node/2612)||
 |2020-05-26|[接触確認アプリに関する仕様書等の公表](https://cio.go.jp/node/2613)||
 |2020-06-16|[厚労省から工程管理をパーソルプロセス＆テクノロジーに発注](https://xtech.nikkei.com/atcl/nxt/news/18/08122/)し更に同社から日本マイクロソフトとFIXERの2社に再委託されていたことが明らかになる||
