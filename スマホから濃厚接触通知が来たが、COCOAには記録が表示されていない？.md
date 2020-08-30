@@ -23,6 +23,7 @@
 冒頭から1本ずつタップして「チェックの詳細」を確認していく。
 
 
+
 2)チェックを簡易にするにはショートカットを使う
 
 https://www.icloud.com/shortcuts/87402f2fc1e64503af50046f12643f42
@@ -33,12 +34,15 @@ https://twitter.com/teriha8t8/status/1295904327135948801
 
 
 
+
 3)AppleDeveloperAccountを持っていればこちらのツールを。
+
 https://github.com/watanabetoshinori/ExposureCheck
 
 https://qrunch.net/@recommended/entries/UX02CASVQbDUm9ap?ref=qrunch
 
 このツールは接触日までだしてくれます。
+
 
 
 3)の方法は一般の方には無理なので、2)のショートカット利用を推奨。
@@ -49,6 +53,7 @@ https://qrunch.net/@recommended/entries/UX02CASVQbDUm9ap?ref=qrunch
 「一致したキーの数」があったらハッシュ値をメモしてください。
 
 # 「(iOS)接触日をHash値より検索するサイト(非公式) 」にアクセス。
+
 https://cacaotest.sakura.ne.jp/
 
 メモしたハッシュ値を検索窓に先頭から入力する(一致したハッシュ値が表示されるまで。大文字小文字の区別はなし)。
