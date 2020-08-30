@@ -9,7 +9,7 @@
 |年月日|COCOA関連|その他関連|
 :----:|----|----
 |2020-03-28|[この日にCOVID-19Raderの最初のコミットが行われる](https://github.com/Covid-19Radar/Covid19Radar/commit/35ce10d6de8c24737db520f1370f4fffcde5f510)||
-|2020-04-06|新型コロナウイルス感染症対策テックチーム[第1回会合(キックオフ会議)](https://cio.go.jp/techteam_kickoff)<br><br> * 日本マイクロソフトやCode for Japan含めたITや通信各社も参加し、平内閣府副大臣より官民連携のプロジェクトが要請された||
+|2020-04-06|新型コロナウイルス感染症対策テックチーム[第1回会合(キックオフ会議)](https://cio.go.jp/techteam_kickoff)<br><br> * 日本マイクロソフトやCode for Japan含めたITや通信各社も参加し、平内閣府副大臣より官民連携のプロジェクトが要請された <br> * 資料１ [新型コロナウイルス感染症の拡大防止対策に資するIT活用について](https://cio.go.jp/sites/default/files/uploads/documents/techteam_20200406_01.pdf) <br> * 資料２ [新型コロナウイルス感染症対策テックチームキックオフ会議出席者リスト](https://cio.go.jp/sites/default/files/uploads/documents/techteam_20200406_02.pdf) によれば日本マイクロソフトからは三名の執行役員が参加||
 |2020-04-09|オンラインイベント[オープンソースで開発が進む濃厚接触確認アプリのテスター求む！](https://power-covid19.connpass.com/event/172809/)connpass上にて参加者募集開始||
 |2020-04-10||[AppleとGoogleが接触確認アプリ向けAPIの共同提供すると発表](https://www.bloomberg.co.jp/news/articles/2020-04-10/Q8L0VJT1UM1101)|
 |2020-04-10|オンラインイベント[ ~~オープンソースで開発が進む濃厚接触確認アプリのテスター求む！~~ ](https://power-covid19.connpass.com/event/172809/)開催延期となる||
