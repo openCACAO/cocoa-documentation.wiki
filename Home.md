@@ -36,7 +36,8 @@
 
 * ドイツ [Corona\-Warn\-App](https://github.com/corona-warn-app/)
 * フランス [StopCovid](https://gitlab.inria.fr/stopcovid19)
-
+* カナダ [Covid Alert](https://github.com/cds-snc/covid-alert-app)
+* スイス [SwissCovid iOS](https://github.com/DP-3T/dp3t-app-ios-ch) / [Android](https://github.com/DP-3T/dp3t-app-android-ch)
 
 ## 日本の感染症対策サイト
 
