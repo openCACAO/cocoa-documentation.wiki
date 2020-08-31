@@ -34,18 +34,6 @@ https://www.icloud.com/shortcuts/87402f2fc1e64503af50046f12643f42
 https://twitter.com/teriha8t8/status/1295904327135948801
 
 
-
-
-３. AppleDeveloperAccountを持っていればこちらのツールも参照してみてください。
-
-https://github.com/watanabetoshinori/ExposureCheck
-
-https://qrunch.net/@recommended/entries/UX02CASVQbDUm9ap?ref=qrunch
-
-
-
-3)の方法は一般の方には無理なので、2)のショートカット利用を推奨。
-
 ショートカットのインストールができない人は1)の方法で。
 
 
