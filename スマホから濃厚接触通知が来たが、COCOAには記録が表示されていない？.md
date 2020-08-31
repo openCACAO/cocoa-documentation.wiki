@@ -36,13 +36,11 @@ https://twitter.com/teriha8t8/status/1295904327135948801
 
 
 
-３. AppleDeveloperAccountを持っていればこちらのツールを。
+３. AppleDeveloperAccountを持っていればこちらのツールも参照してみてください。
 
 https://github.com/watanabetoshinori/ExposureCheck
 
 https://qrunch.net/@recommended/entries/UX02CASVQbDUm9ap?ref=qrunch
-
-このツールは接触日までだしてくれます。
 
 
 
