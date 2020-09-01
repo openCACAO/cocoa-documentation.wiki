@@ -11,7 +11,7 @@
 
 ## アプリのダウンロード先
 
-- iPone [App Store](https://apps.apple.com/jp/app/id1516764458)
+- iPhone [App Store](https://apps.apple.com/jp/app/id1516764458)
 - Android [Google Play](https://play.google.com/store/apps/details?id=jp.go.mhlw.covid19radar)
 
 ## アプリのリリースノート
