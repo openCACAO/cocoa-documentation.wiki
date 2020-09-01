@@ -10,10 +10,6 @@
 
 ## TemporaryExposureKeys関連
 
-- [キーの数から接触日（非公式）を推定（接触日シート）](https://docs.google.com/spreadsheets/d/16ZrHDBJXTgg0eKfIQbr-d4BwkgTbV4-5MG6BcyU7d_Q/edit#gid=0) by [鈴木健治](https://twitter.com/info_kvaluation)さん
-
-  - [一致したキーがあるときに、その接触日を知る方法](https://kval.jp/tek-driven_analysis/)
-
 - [covid19radar_detail.py](https://gist.github.com/reinforce-lab/7810b3edc4aee5a72c41c928d4d89076) by [@u_akihiro](https://twitter.com/u_akihiro)さん
 
   - 日本のCOVID-19接触確認のデータを取得して、アイテムを見る
