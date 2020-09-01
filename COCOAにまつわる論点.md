@@ -14,8 +14,8 @@
 
 3. そもそも実質上、COCOAとCOVID-19Rader オープンソースプロジェクトは同一なのでは無いか？違うなら何が異なるか？
   
-   - COCOAがCOVID-19Raderより派生しているなら[Mozilla Public License](https://ja.wikipedia.org/wiki/Mozilla_Public_License)の規定によりCOCOA自信もOSSとして公開されなければならず、ライセンス違反
-     - 2020−09−01にCOCOA独自のソースコードが公開され、一応クリアされたが、COVID-19Raderよりの派生との説明は無く関係性は明言されていない。ライセンスはMozilla Public Licenseを引き継いだ
+   - ~~~COCOAがCOVID-19Raderより派生しているなら[Mozilla Public License](https://ja.wikipedia.org/wiki/Mozilla_Public_License)の規定によりCOCOA自信もOSSとして公開されなければならず、ライセンス違反~~~
+     - 2020−09−01にCOCOA独自のソースコードが公開されクリアされた
 
    - 同様に、厚労省公式シンボルマークがオープンソースプロジェクトのライセンス下に公開されているのは何故か [iOS](https://github.com/Covid-19Radar/Covid19Radar/tree/master/Covid19Radar/Covid19Radar.iOS/Resources) [Android](https://github.com/Covid-19Radar/Covid19Radar/tree/master/Covid19Radar/Covid19Radar.Android/Resources)
      - COCOA独自ソースコード公開後も変更無し
