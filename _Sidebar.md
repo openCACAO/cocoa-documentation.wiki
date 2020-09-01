@@ -31,7 +31,7 @@
 
  [COCOA GitHub](https://github.com/cocoa-mhlw/cocoa)
 
- [Covid19Radar](https://github.com/Covid-19Radar)
+ [Covid-19Radar GitHub](https://github.com/Covid-19Radar)
 
 ## COCOAのダウンロード
 
