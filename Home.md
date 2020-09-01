@@ -11,7 +11,7 @@
 
 ## アプリのダウンロード先
 
-- iPone [App Store](https://apps.apple.com/jp/app/id1516764458)
+- iPhone [App Store](https://apps.apple.com/jp/app/id1516764458)
 - Android [Google Play](https://play.google.com/store/apps/details?id=jp.go.mhlw.covid19radar)
 
 ## アプリのリリースノート
@@ -36,7 +36,8 @@
 
 * ドイツ [Corona\-Warn\-App](https://github.com/corona-warn-app/)
 * フランス [StopCovid](https://gitlab.inria.fr/stopcovid19)
-
+* カナダ [Covid Alert](https://github.com/cds-snc/covid-alert-app)
+* スイス [SwissCovid iOS](https://github.com/DP-3T/dp3t-app-ios-ch) / [Android](https://github.com/DP-3T/dp3t-app-android-ch)
 
 ## 日本の感染症対策サイト
 
