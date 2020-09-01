@@ -33,3 +33,4 @@
 |2020-08-06|1.1.2においても通知不具合が発生していることを[NHKが報じる](https://www3.nhk.or.jp/news/html/20200806/k10012555161000.html)<br><br> * ネットでは7月末頃にはすでに既知の問題だった||
 |2020-08-06|[COVID-19Raderが1.1.2が最終ストアリリースであったことを告げる](https://github.com/Covid-19Radar/Covid19Radar/releases/tag/v1.1.2)||
 |2020-08-19|新型コロナウイルス感染症対策テックチーム[第4回会合](https://cio.go.jp/node/2707)||
+|2020-09-01|[COCOA独自のソースコードレポジトリ](https://github.com/cocoa-mhlw/cocoa)を公開 [発表文](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html#sc) 内容は1.1.2時点(2020−07−12付)||
