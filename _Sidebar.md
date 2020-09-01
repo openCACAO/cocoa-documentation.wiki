@@ -29,6 +29,10 @@
 
  [厚生労働省の解説ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html)
 
+ [COCOA GitHub](https://github.com/cocoa-mhlw/cocoa)
+
+ [Covid19Radar](https://github.com/Covid-19Radar)
+
 ## COCOAのダウンロード
 
  [![iPhone App Store](https://github.com/openCACAO/cocoa-documentation/blob/master/images/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg)](https://apps.apple.com/jp/app/id1516764458)
