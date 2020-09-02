@@ -52,7 +52,7 @@ https://cacaotest.sakura.ne.jp/
 
 
 # 陽性者と接触した可能性がある日を割り出した後、感染リスクの判断および行動変容は各自の判断でお願いします。  
-[厚労省のCOCOAに関するFAQページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html)に、過ごし方に関する情報があります（通知が来た場合の[「検査について」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q20)と[「自宅待機について」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q21)）。参考にしてください。
+[厚労省のCOCOAに関するFAQページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html)に、過ごし方に関する情報があります（通知が来た場合の[「検査について」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q20)と[「自宅待機について」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q21)[「心当たりがない場合について」](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q27)）。参考にしてください。
 
 
 それでもなお、何をどうすればいいのか一切の判断ができない方は、厚労省サポート(appsupport@cov19.mhlw.go.jp)にメールを。  
