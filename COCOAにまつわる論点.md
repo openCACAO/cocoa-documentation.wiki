@@ -12,6 +12,8 @@
 
 2. 主要開発者が放棄した[COVID-19Rader オープンソースプロジェクト](https://github.com/Covid-19Radar/Covid19Radar)を今後どうするのか
 
+   - → COCOA独自のソースコードが公開された後に厚労省サイトにて「接触確認アプリの仕組みについて透明性を確保し、皆様に安心してご利用いただくため、また、国民の皆様から幅広くご意見をいただいて接触確認アプリの機能等の改善を図っていくため、接触確認アプリのソースコードを以下のウェブサイトで公開しております」との記載。[GitHub](https://github.com/cocoa-mhlw/cocoa/blob/master/README.ja.md)では「COCOAはProject Covid19Radarを元に開発されています」と記載されたが、扱いについては9/2現在明言されていない
+
 3. そもそも実質上、COCOAとCOVID-19Rader オープンソースプロジェクトは同一なのでは無いか？違うなら何が異なるか？
   
    - COCOAがCOVID-19Raderより派生しているなら[Mozilla Public License](https://ja.wikipedia.org/wiki/Mozilla_Public_License)の規定によりCOCOA自信もOSSとして公開されなければならず、ライセンス違反
