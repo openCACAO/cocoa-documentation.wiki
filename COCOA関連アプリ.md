@@ -29,7 +29,7 @@
 - [(iOS)接触日をHash値より検索するサイト(非公式)](https://cacaotest.sakura.ne.jp/) by [えじもじゃ](https://twitter.com/edisonMJsss)さん
 
   - iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録にあるHASH値から接触日を検索することができます。
-
+  - wiki[『接触日検索サイト「cacaotest」について』](https://github.com/openCACAO/cocoa-documentation/wiki/%E6%8E%A5%E8%A7%A6%E6%97%A5%E6%A4%9C%E7%B4%A2%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Ccacaotest%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)に使い方等の説明があります。
   - HASH値と接触日の特定コードロジック：　https://github.com/openCACAO/cocoa-ios-date-identification
 
 - [tek-aggregate](https://github.com/sumo-sumo/sumo-rep) by [すも](https://twitter.com/SumoManned)
