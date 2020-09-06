@@ -8,7 +8,7 @@ iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録�
 
 【例　AAABBB111　at 2020/08/16 9:00:00 - 2020/08/17 9:00:00　の場合、8/16午前9時～8/17午前9時の24時間のどこか】
 
-## HASH値と接触日の特定コードロジック：
+## HASH値と接触日の計算方法：
 　https://github.com/openCACAO/cocoa-ios-date-identification
 
 
