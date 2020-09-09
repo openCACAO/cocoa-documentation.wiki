@@ -37,6 +37,8 @@
 
 ## COCOAのダウンロード
 
+ 現在の最新バージョン: **1.1.3** (2020-9-08)
+
  [![iPhone App Store](https://github.com/openCACAO/cocoa-documentation/blob/master/images/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg)](https://apps.apple.com/jp/app/id1516764458)
 
  [![Google Play](https://github.com/openCACAO/cocoa-documentation/blob/master/images/google-play-badge.svg)](https://play.google.com/store/apps/details?id=jp.go.mhlw.covid19radar)
