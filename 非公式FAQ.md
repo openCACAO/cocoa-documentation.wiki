@@ -193,4 +193,6 @@ iOS13.7
 
 との事でした。
 
+関連 : [cocoa-issues#20](https://github.com/openCACAO/cocoa-issues/issues/20)
+
 (とりあえずここまで…)
