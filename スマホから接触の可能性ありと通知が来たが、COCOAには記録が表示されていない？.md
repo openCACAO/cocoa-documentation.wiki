@@ -28,19 +28,24 @@
 
 
 チェックを簡易にするにはショートカットを使う  
-iOS13.6用   
-https://www.icloud.com/shortcuts/87402f2fc1e64503af50046f12643f42
+最新版ver1.6  
+https://www.icloud.com/shortcuts/88245c529c7c436cbb09bf25120f9090
 
-iOS13.7用  
+ショートカット改良履歴  
+ver1.2(iOS13.6専用)   
+https://www.icloud.com/shortcuts/87402f2fc1e64503af50046f12643f42
+ver1.4(ver1.6に置換を) 
 https://www.icloud.com/shortcuts/d5065dd63e9745438735b2c9f28e3139
 
 
-インストール方法はTwitterのスレッドを参照  
+インストール方法はTwitterのスレッドを参照(TweetはURLが違うのに注意してください)  
 https://twitter.com/teriha8t8/status/1295904327135948801
 
 追記: iOS13.7からはアウトプットがツリー構造に変わります。アウトプットの構造が変わるとiOS13.6用ショートカットは使えません。 
 
 追記: iOS13.7用にショートカットがver1.4に更新されました。ショートカットを置換してください。  
+
+追記: ショートカットがver1.6に更新されました。  
 
 
 
