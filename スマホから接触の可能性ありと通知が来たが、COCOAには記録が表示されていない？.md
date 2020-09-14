@@ -31,7 +31,7 @@
 最新版ver1.6  
 https://www.icloud.com/shortcuts/88245c529c7c436cbb09bf25120f9090
 
-ショートカット改良履歴  
+ショートカット改良履歴
 * ver1.2(iOS13.6専用)   
 * https://www.icloud.com/shortcuts/87402f2fc1e64503af50046f12643f42
 * ver1.4(iOS13.7に対応。ver1.6に置換を) 
