@@ -23,7 +23,7 @@ iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録�
 
 ## その他補足事項
 
-#### 不一致があった場合どうするか
+#### 通知とアプリ画面に不一致があった場合どうするか
 
  [厚労省のFAQの公式回答](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q27)は、COCOA相談専用メール（appsupport@cov19.mhlw.go.jp）に連絡をしてくださいということになっています。
 
