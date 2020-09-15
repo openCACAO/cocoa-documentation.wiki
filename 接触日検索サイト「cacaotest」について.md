@@ -21,15 +21,19 @@ iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録�
 - iOSから一致したキーを確認する方法、Hashの場所、一致したキーがあった場合の行動等の記述があります。
 - 接触日検索サイトを使用する際に一読をお勧めします。
 
-### 不一致があった場合どうするか
-* [厚労省のFAQの公式回答](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q27)は、COCOA相談専用メール（appsupport@cov19.mhlw.go.jp）に連絡をしてくださいということになっています。
+## その他補足事項
 
-### 自宅待機すべきかどうか
-[厚労省のFAQを見ると](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q23)、
+#### 不一致があった場合どうするか
+
+ [厚労省のFAQの公式回答](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q27)は、COCOA相談専用メール（appsupport@cov19.mhlw.go.jp）に連絡をしてくださいということになっています。
+
+#### 自宅待機すべきかどうか
+
+ [厚労省のFAQを見ると](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q23)、
 > 症状がある場合、過去2週間以内に身近に接した方に感染者や症状のある方がいらっしゃる場合、またこれらの心当たりがなくても帰国者・接触者外来等への受診を希望する場合は、自宅待機の上、速やかに帰国者・接触者外来等の受診を御相談ください。
 
 とあります。9/11時点、iOSの画面表示がなく一致したキーが発見された場合の厚労省のメール回答には、該当項目があった場合には
-[帰国者接触者相談センター一覧](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19-kikokusyasessyokusya.html)に連絡をとありますので参考にしてください。
+[各都道府県が公表している、帰国者・接触者相談センター](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19-kikokusyasessyokusya.html)に連絡をとありますので参考にしてください。
 
 それ以外の場合は普段通り過ごして良いようですが、体調に変化があった場合には速やかに該当の連絡先に連絡をしたほうが良いようです。
 
