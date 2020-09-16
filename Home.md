@@ -16,7 +16,11 @@
 
 ## アプリのリリースノート
 
+[アプリに関するこれまでの更新情報 (公式) ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html#h2_free10)
+
 ## 既知の不具合
+
+[[非公式障害情報とその対策]]
 
 ## 接触確認アプリの仕様書
 * 政府CIOポータル　[接触確認アプリに関する仕様書等の公表](https://cio.go.jp/node/2613)
