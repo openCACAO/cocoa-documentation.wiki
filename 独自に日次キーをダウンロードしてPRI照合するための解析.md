@@ -21,9 +21,10 @@ Output ← AES128(Key, Data)
 
 ### 図
 
-![](images/20200919_02.jpg)
+![](https://pbs.twimg.com/media/EiSrgAqUwAU4Poz?format=jpg&name=900x900)
 
-![](images/20200919_01.jpg)
+![](https://pbs.twimg.com/media/EiSribcVoAA6b21?format=jpg&name=small)
+
 
 
 ### ENIntervalNumber, 時刻 ENIN
@@ -102,26 +103,12 @@ ENIN_j = 0時のTimestamp + 600 * j
 
 ## キーマッチの詳細シーケンス
 
-![](images/20200920_01.jpg)
+![](https://pbs.twimg.com/media/EiSrkoxVgAIYXL1?format=png&name=small)
 
 ここの部分の詳細を記述する
 
-```mermaid
-sequenceDiagram
+![](https://pbs.twimg.com/media/EiSslyGVoAAPfmc?format=jpg&name=900x900)
 
-発信者 ->> 発信者: TEK_i
-発信者 ->> 受信者: RPI_ij*
-受信者 ->> EN API: RPI_ij* を保存
-発信者 ->> Key Server: TEK_i
-Key Server ->> 受信者: TEK_i
-受信者 ->> EN API: TEK_i
-EN API  ->>  EN API: RPIK_i <- HKDF(TEK_i)  
-EN API  ->>  EN API:  -> 144個のRPI_ij <- AES128(RPIK_i,j)
-loop 照合
-    EN API  ->>  EN API: RPI_ij* と RPI_ij がマッチ
-end
-EN API  ->> 受信者: matchKeyCount > 0 で通知。TEK_i を返す
-```
 
 0. 発信者は、1日の最初に TEK_i を生成して保持する。
 1. 受信者は、BLEで発信者のRPIを受けている。これが濃厚接触時に、RPI_i*として EN API内に保存する
@@ -241,3 +228,22 @@ bool MatchingHelper::GenerateIds(const uint8_t *diagnosis_key,
 - COCOA システム仕様書
     - [資料１： 接触確認アプリ及び関連システム仕様書](https://cio.go.jp/sites/default/files/uploads/documents/techteam_20200526_01.pdf)
 
+
+## シーケンスのコード
+
+```mermaid
+sequenceDiagram
+
+発信者 ->> 発信者: TEK_i
+発信者 ->> 受信者: RPI_ij*
+受信者 ->> EN API: RPI_ij* を保存
+発信者 ->> Key Server: TEK_i
+Key Server ->> 受信者: TEK_i
+受信者 ->> EN API: TEK_i
+EN API  ->>  EN API: RPIK_i <- HKDF(TEK_i)  
+EN API  ->>  EN API:  -> 144個のRPI_ij <- AES128(RPIK_i,j)
+loop 照合
+    EN API  ->>  EN API: RPI_ij* と RPI_ij がマッチ
+end
+EN API  ->> 受信者: matchKeyCount > 0 で通知。TEK_i を返す
+```
