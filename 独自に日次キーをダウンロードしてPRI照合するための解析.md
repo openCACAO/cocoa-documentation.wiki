@@ -82,11 +82,11 @@ PaddedData_j の構造
 - PaddedDataj[6...11] = 0x000000000000
 - PaddedDataj[12...15] = ENIN_j
 
-ENIN_j は ENIntervalNumber(Timestamp) となるため、600毎に加算された値になる。
+ENIN_j は ENIntervalNumber(Timestamp) となるため、1ずつ加算される。
 データはリトルエンディアンで書き込む
 
 ```
-ENIN_j = 0時のTimestamp + 600 * j
+ENIN_j = ENIntervalNumber(Timestamp) + j
 ```
 
 ### Associated Encrypted Metadata Key
@@ -116,12 +116,15 @@ ENIN_j = 0時のTimestamp + 600 * j
 3. 陽性登録の翌日、受信者は TEK_i を Key Server からダウンロードする
 4. 受信者は EN API へ TEK_i を送る。これは、ダウンロードされる TEKs 全てが送られる。
 5. HKDF 関数を使い、RPIK_i を生成する。
-6. AES128 関数を使い、144個の RPI_ij を生成する。j は 10分毎の timestamp 
-7. 受信者が保持している RPI_ij* とすべての　RPI_ij を照合させる。
-8. ここで一致した RPI_ij があるとき、matchKeyCount > 0 として「接触の可能性あり」となる。
+6. RPIK_i から、144個分の PaddedDataj を繋げたデータを作る
+7. AES128 関数を使い、繋げたデータを暗号化する。
+8. 144分割して RPI_ij に割り当てる 
+9. 受信者が保持している RPI_ij* とすべての　RPI_ij を照合させる。
+10. ここで一致した RPI_ij があるとき、matchKeyCount > 0 として「接触の可能性あり」となる。
+
 
 RPI_ij の照合は EN API 内で行われているが、このロジックは公開情報のため、自前で実装が可能である。
-EN API では、8の時点で TEK_i を返すため、日単位でしか接触時間がわからない。
+EN API では、10.の時点で TEK_i を返すため、日単位でしか接触時間がわからない。
 しかし、自前でRPI照合の処理を行えば、RPI_ijが判明するため j のとき、つまり10分単位での接触時刻が取得可能と思われる。
 
 
@@ -154,28 +157,46 @@ aes.BlockSize <- 128;
 aes.KeySize <- 128;
 aes.IV <- [| for i in 0..15 -> byte(0) |]    // IV は null 固定
 aes.Key <- RPIKi
-aes.Mode <- CipherMode.CBC;
+aes.Mode <- CipherMode.ECB;
+aes.Padding <- PaddingMode.PKCS7;
+printfn "key %s IV %s" (bytestohex( aes.Key )) (bytestohex( aes.IV ))
+let aes = new AesCryptoServiceProvider();
+aes.BlockSize <- 128;
+aes.KeySize <- 128;
+aes.IV <- [| for i in 0..15 -> byte(0) |]    // IV は null 固定
+aes.Key <- RPIKi
+aes.Mode <- CipherMode.ECB;
 aes.Padding <- PaddingMode.PKCS7;
 printfn "key %s IV %s" (bytestohex( aes.Key )) (bytestohex( aes.IV ))
 
-for i in 0..144 do
-    let ENINj = ENINi + i * 10*60
-    let PaddedDataj : byte[] = 
-        Array.concat [
-                stobytes("EN-PRI") 
+// PaddedDatajを144個分まとめて暗号化する
+/// その後で144分割して16バイトにする
+/// 最後に16バイト余るが無視でよいらしい
+// PaddedDataj[0..5] = "EN-PRI"
+// PaddedDataj[6..11] = 0x0
+// PaddedDataj[12..15] = ENINj
+let PaddedDataj : byte[] = 
+    Array.concat [
+        for i in 0..143 do
+            Array.concat [
+                stobytes("EN-RPI") 
                 [| for i=6 to 11 do byte(0) |]
-                itobytes(ENINj)
+                itobytes(ENINi + i )
             ]
-    let AES(data: byte[]) =
-        let encrypt = aes.CreateEncryptor()
-        let encrypted = encrypt.TransformFinalBlock( data, 0, data.Length )
-        encrypted
+    ]
+let AES(data: byte[]) =
+    let encrypt = aes.CreateEncryptor()
+    let encrypted = encrypt.TransformFinalBlock( data, 0, data.Length )
+    encrypted
+let RPIij = AES(PaddedDataj)
+printfn "PaddedDataj len: %d" PaddedDataj.Length
+printfn "RPIij len: %d" RPIij.Length
+// 144分割する
+for i in 0..143 do 
+    let RPIj = RPIij.AsSpan(0+16*i,16).ToArray()
+    let ENINj = ENINi + i 
+    printfn "%d RPI %s" ENINj  (bytestohex( RPIj ))
 
-    let RPIij = AES(PaddedDataj)
-    // 32バイト返ってくるが、先頭の16バイトだけ利用する
-    let RPIijlow = RPIij.AsSpan(0,16).ToArray()
-    printfn "%d %s RPI %s" ENINj (bytestohex(PaddedDataj)) (bytestohex( RPIijlow ))
-    ()
 ```
 
 - HKDF 関数に渡す solt は常に null でよい
@@ -234,6 +255,7 @@ bool MatchingHelper::GenerateIds(const uint8_t *diagnosis_key,
 ```mermaid
 sequenceDiagram
 
+
 発信者 ->> 発信者: TEK_i
 発信者 ->> 受信者: RPI_ij*
 受信者 ->> EN API: RPI_ij* を保存
@@ -241,7 +263,9 @@ sequenceDiagram
 Key Server ->> 受信者: TEK_i
 受信者 ->> EN API: TEK_i
 EN API  ->>  EN API: RPIK_i <- HKDF(TEK_i)  
-EN API  ->>  EN API:  -> 144個のRPI_ij <- AES128(RPIK_i,j)
+EN API  ->>  EN API: 144 個の PaddedDataj を繋げたデータを作る
+EN API  ->>  EN API: 暗号化したデータ <- AES128(RPIK_i,j)
+EN API  ->>  EN API: 144分割して RPI_ij に保存
 loop 照合
     EN API  ->>  EN API: RPI_ij* と RPI_ij がマッチ
 end
