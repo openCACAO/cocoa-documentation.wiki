@@ -107,7 +107,7 @@ ENIN_j = ENIntervalNumber(Timestamp) + j
 
 ここの部分の詳細を記述する
 
-![](https://pbs.twimg.com/media/EiSslyGVoAAPfmc?format=jpg&name=900x900)
+![](https://pbs.twimg.com/media/Eicj3VOVkAAlaRN?format=jpg&name=large)
 
 
 0. 発信者は、1日の最初に TEK_i を生成して保持する。
