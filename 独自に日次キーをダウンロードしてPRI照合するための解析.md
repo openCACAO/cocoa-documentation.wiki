@@ -144,8 +144,8 @@ let TEKi : byte[] = hextobytes(TEKi_S)
 let rolling_start_interval_number = 2665440
 // 24時間固定
 let rolling_period = 144
-// timestamp に直す
-let ENINi = rolling_start_interval_number * 10 * 60 
+// そのまま使う
+let ENINi = rolling_start_interval_number 
 
 let EN_PRIK : byte[] = stobytes("EN-RPIK")
 let RPIKi = HKDF( TEKi, null, EN_PRIK ,16)  // solt は null 固定
