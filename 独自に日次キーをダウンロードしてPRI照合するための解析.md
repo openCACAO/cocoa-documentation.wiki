@@ -59,7 +59,7 @@ tek_i ← CRNG(16)
 RPIK_i ← HKDF(tek_i, NULL, UTF8("EN-RPIK"), 16)
 ```
 
-- Solt が NULL 固定になっている理由は、全デバイスに Solt が含まれるため秘匿する理由がないためと思われる
+- salt が NULL 固定になっている理由は、全デバイスに salt が含まれるため秘匿する理由がないためと思われる
 - ハッシュ計算した後の RPIK_i から、tek_i を計算することはできない。
 
 
@@ -148,7 +148,7 @@ let rolling_period = 144
 let ENINi = rolling_start_interval_number 
 
 let EN_PRIK : byte[] = stobytes("EN-RPIK")
-let RPIKi = HKDF( TEKi, null, EN_PRIK ,16)  // solt は null 固定
+let RPIKi = HKDF( TEKi, null, EN_PRIK ,16)  // salt は null 固定
 
 let aes = new AesCryptoServiceProvider();
 aes.BlockSize <- 128;
@@ -196,7 +196,7 @@ for i in 0..143 do
     printfn "%d RPI %s" ENINj  (bytestohex( RPIj ))
 
 ```
-- HKDF 関数に渡す solt は常に null でよい
+- HKDF 関数に渡す salt は常に null でよい
 - AES 関数に渡す IV（初期ベクタ）は null でよい 
 
 通常はなんらかの初期値を与えるが、全デバイスで共通となるため、null となっていると思われる。
@@ -242,7 +242,7 @@ bool MatchingHelper::GenerateIds(const uint8_t *diagnosis_key,
 - 暗号化の仕様
     - [Exposure Notification \- Cryptography Specification\.pages](chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html)
 - Android EN API の内部コードのスナップショット
-    - [google/exposure\-notifications\-internals: This repository contains snippets of code that show how the Exposure Notifications API works inside the Google Play services layer\.](https://github.com/google/exposure-notifications-internals)
+    - [google/exposure\-notifications\-internals: This repository?contains snippets of code that show how the Exposure Notifications API works inside the Google Play services layer\.](https://github.com/google/exposure-notifications-internals)
 - COCOA システム仕様書
     - [資料１： 接触確認アプリ及び関連システム仕様書](https://cio.go.jp/sites/default/files/uploads/documents/techteam_20200526_01.pdf)
 
