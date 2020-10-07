@@ -2,14 +2,14 @@
 
 - iOSでCOVID-19 の接触確認アプリで収集された接触のログ記録にあるHASH値から陽性者と近くにいた日（午前9時から翌日午前9時の24時間）を検索することができます。
 
-- COCOAで分かるのは陽性者の近くにいたことだけであり、該当の日があっても[必ずしも濃厚接触ではない](https://github.com/openCACAO/cocoa-documentation/wiki/%E6%8E%A5%E8%A7%A6%E6%97%A5%E6%A4%9C%E7%B4%A2%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Ccacaotest%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/_edit#%E6%B3%A8%E4%B8%80%E8%87%B4%E3%81%97%E3%81%9F%E3%82%AD%E3%83%BC%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%A7%E3%82%82%E3%81%9D%E3%82%8C%E3%81%8C%E5%BF%85%E3%81%9A%E3%81%97%E3%82%82%E6%BF%83%E5%8E%9A%E6%8E%A5%E8%A7%A6%E3%81%AB%E8%A9%B2%E5%BD%93%E3%81%99%E3%82%8B%E3%82%8F%E3%81%91%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93)ことに注意してください。
-- 厚労省の[FAQ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-7)によると、「一致したキー」は１メートル以内で15分以上という判定基準よりも広範な、ＯＳが検知したすべての陽性者との接触情報を表示しているものです。一致したキーがあることだけでは１ｍ１５分の判定を満たしたことにはなりません。
+- COCOAで分かるのは陽性者の近くにいたことだけであり、該当の日があっても[必ずしも濃厚接触ではない](https://github.com/openCACAO/cocoa-documentation/wiki/%E6%8E%A5%E8%A7%A6%E6%97%A5%E6%A4%9C%E7%B4%A2%E3%82%B5%E3%82%A4%E3%83%88%E3%80%8Ccacaotest%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/_edit#%E6%B3%A8%E4%B8%80%E8%87%B4%E3%81%97%E3%81%9F%E3%82%AD%E3%83%BC%E3%81%8C%E3%81%82%E3%81%A3%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%A7%E3%82%82%E3%81%9D%E3%82%8C%E3%81%8C%E5%BF%85%E3%81%9A%E3%81%97%E3%82%82%E6%BF%83%E5%8E%9A%E6%8E%A5%E8%A7%A6%E3%81%AB%E8%A9%B2%E5%BD%93%E3%81%99%E3%82%8B%E3%82%8F%E3%81%91%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8A%E3%81%BE%E3%81%9B%E3%82%93)ことに注意してください。この[ツイート](https://twitter.com/teriha8t8/status/1312705827262742529?s=20)を参考に陽性者と近くにいた日の自分の行動を思い出してください。
+- 厚労省の[FAQ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-7)によると、「一致したキー」は１メートル以内で15分以上という判定基準よりも広範な、ＯＳが検知したすべての陽性者との接触情報を表示しているものです。「一致したキー」があることだけでは１ｍ１５分の判定を満たしたことにはなりません。
 
 ## 対応OS : iOS専用です。
 AndroidのHASH値には対応していません
 
 ## ※ver1.1.3以前のCOCOAに関する注意事項
-- [厚労省のFAQ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-4)によると、ver1.1.3以前のバージョンを使用すると1メートル以内で15分以上という判定基準よりも広範な接触についてプッシュ通知が表示されていることが明らかになっています。範囲外の通知も来ている可能性を考慮してください。
+- [厚労省のFAQ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-4)によると、ver1.1.3以前のバージョンを使用すると1メートル以内で15分以上という判定基準よりも広範な接触について[プッシュ通知](https://github.com/openCACAO/cocoa-documentation/wiki/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E9%80%9A%E7%9F%A5)が表示されていることが明らかになっています。範囲外の通知も来ている可能性を考慮してください。
 
 ## 使い方
 -  ハッシュ値を検索窓に先頭から数桁入力してください
@@ -68,6 +68,6 @@ App Storeの右上の人型アイコンをタップし「アカウント」の�
 
 - アプリの通知が来たり、一致したキーがあったとしても、必ずしも濃厚接触ではないことに注意してください。
 
- - アプリの通知は、[厚労省FAQ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html)の問⑤－５を見ると、「ご利用のスマートフォン同士が、概ね1メートル以内の距離で15分以上の近接した状態にあった場合、接触として検知される可能性が高くなりますが、機器の性能や周辺環境（ガラス窓や薄い障壁など）、端末を所持する方向などの条件や状態により、計測する距離や時間に差が生じますので、正確性を保証するものではありません」とあります。[ver1.1.3まで判定基準よりも広範囲通知を出す不具合がある](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-4)ようですが、ver1.1.4以降も通知が来たとして確実に１ｍ１５分の条件であるとは限らないことになります。
+ - アプリの通知は、[厚労省FAQ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html)の問⑤－５を見ると、「ご利用のスマートフォン同士が、概ね1メートル以内の距離で15分以上の近接した状態にあった場合、接触として検知される可能性が高くなりますが、機器の性能や周辺環境（ガラス窓や薄い障壁など）、端末を所持する方向などの条件や状態により、計測する距離や時間に差が生じますので、正確性を保証するものではありません」とあります。[ver1.1.3まで判定基準よりも広範囲通知を出す不具合がある](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-4)ようですが、ver1.1.4以降も[通知](https://github.com/openCACAO/cocoa-documentation/wiki/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E9%80%9A%E7%9F%A5)が来たとして確実に１ｍ１５分の条件であるとは限らないことになります。
 
-- 一致したキーの発生条件は、[厚労省ＦＡＱ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-7)によると「１メートル以内で15分以上という判定基準よりも広範な、ＯＳが検知したすべての陽性者との接触情報を表示しているものです。」とあります。ver1.1.4以降は一致したキーが通知よりも広い範囲で発生することになります。
+- 一致したキーの発生条件は、[厚労省ＦＡＱ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/covid19_qa_kanrenkigyou_00009.html#Q4-7)によると「１メートル以内で15分以上という判定基準よりも広範な、ＯＳが検知したすべての陽性者との接触情報を表示しているものです。」とあります。ver1.1.4以降は一致したキーが[通知](https://github.com/openCACAO/cocoa-documentation/wiki/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E9%80%9A%E7%9F%A5)よりも広い範囲で発生することになります。
