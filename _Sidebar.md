@@ -39,6 +39,10 @@
 
  [COCOA GitHub](https://github.com/cocoa-mhlw/cocoa)
 
+![GitHub commit activity](https://img.shields.io/github/commit-activity/m/cocoa-mhlw/cocoa) ![GitHub last commit](https://img.shields.io/github/last-commit/cocoa-mhlw/cocoa)
+
+![GitHub issues](https://img.shields.io/github/issues-raw/cocoa-mhlw/cocoa) ![GitHub closed issues](https://img.shields.io/github/issues-closed-raw/cocoa-mhlw/cocoa) ![GitHub pull requests](https://img.shields.io/github/issues-pr-raw/cocoa-mhlw/cocoa) ![GitHub closed pull requests](https://img.shields.io/github/issues-pr-closed-raw/cocoa-mhlw/cocoa)
+
  [Covid-19Radar GitHub](https://github.com/Covid-19Radar)
 
 ## COCOAのダウンロード
