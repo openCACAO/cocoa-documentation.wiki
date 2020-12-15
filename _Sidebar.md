@@ -32,7 +32,6 @@
 
  [COCOAコード解析](COCOAコード解析)
 
-
 ## 公式リンク
 
  [厚生労働省の解説ページ](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/cocoa_00138.html)
@@ -47,7 +46,7 @@
 
 ## COCOAのダウンロード
 
- 現在の最新バージョン: **1.2.0** (2020-12-03)
+ 現在の最新バージョン: **1.2.1** (2020-12-15)
 
  [![iPhone App Store](https://github.com/openCACAO/cocoa-documentation/blob/master/images/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg)](https://apps.apple.com/jp/app/id1516764458)
 
