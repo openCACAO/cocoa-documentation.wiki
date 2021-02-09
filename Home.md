@@ -46,7 +46,9 @@ https://www.mhlw.go.jp/content/000661724.pdf
 * フランス [StopCovid](https://gitlab.inria.fr/stopcovid19)
 * カナダ [Covid Alert](https://github.com/cds-snc/covid-alert-app)
 * スイス [SwissCovid iOS](https://github.com/DP-3T/dp3t-app-ios-ch) / [Android](https://github.com/DP-3T/dp3t-app-android-ch)
-* イギリス [NHS COVID-19 iOS](https://github.com/nhsx/covid-19-app-ios-ag-public) / [Android](https://github.com/nhsx/covid-19-app-android-ag-public) / [backend](https://github.com/nhsx/covid19-app-system-public)
+* イングランドとウェールズ [NHS COVID-19 iOS](https://github.com/nhsx/covid-19-app-ios-ag-public) / [Android](https://github.com/nhsx/covid-19-app-android-ag-public) / [backend](https://github.com/nhsx/covid19-app-system-public)
+
+そのほかのリンクに関しては[各国のオープンソース](各国のオープンソース)へ
 
 ## 日本の感染症対策サイト
 
