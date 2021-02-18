@@ -46,7 +46,7 @@
 
 ## COCOAのダウンロード
 
- 現在の最新バージョン: **1.2.1** (2020-12-15)
+ 現在の最新バージョン: **1.2.2** (2021-02-18)
 
  [![iPhone App Store](https://github.com/openCACAO/cocoa-documentation/blob/master/images/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg)](https://apps.apple.com/jp/app/id1516764458)
 
