@@ -30,4 +30,8 @@ WEBや紙媒体で読める記事へのリンク集です。
 
 * [新型コロナ: 接触確認アプリ、4カ月通知されず　アンドロイド利用者: 日本経済新聞](https://www.nikkei.com/article/DGXZQODG03A2B0T00C21A2000000/)
 
+## 一般社団法人PublicMeetsInnovation（PMI）
 
+* [【PublicNotes特集】COCOAはなぜ機能しないのか（前編）～パーソルとの契約を「変更」した経緯～｜一般社団法人PublicMeetsInnovation（PMI）｜note](https://note.com/pmi/n/n92659626d422)
+* [【PublicNotes特集】COCOAはなぜ機能しないのか（中編）～開発体制にひそんでいた３つの落とし穴～｜一般社団法人PublicMeetsInnovation（PMI）｜note](https://note.com/pmi/n/na688f64d9aaa)
+* [【PublicNotes特集】COCOAはなぜ機能しないのか（後編）～「失敗」に終わらせないために　社会制度にテクノロジーを位置づける～｜一般社団法人PublicMeetsInnovation（PMI）｜note](https://note.com/pmi/n/n2a2e57b2c924)
