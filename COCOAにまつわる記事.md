@@ -35,3 +35,7 @@ WEBや紙媒体で読める記事へのリンク集です。
 * [【PublicNotes特集】COCOAはなぜ機能しないのか（前編）～パーソルとの契約を「変更」した経緯～｜一般社団法人PublicMeetsInnovation（PMI）｜note](https://note.com/pmi/n/n92659626d422)
 * [【PublicNotes特集】COCOAはなぜ機能しないのか（中編）～開発体制にひそんでいた３つの落とし穴～｜一般社団法人PublicMeetsInnovation（PMI）｜note](https://note.com/pmi/n/na688f64d9aaa)
 * [【PublicNotes特集】COCOAはなぜ機能しないのか（後編）～「失敗」に終わらせないために　社会制度にテクノロジーを位置づける～｜一般社団法人PublicMeetsInnovation（PMI）｜note](https://note.com/pmi/n/n2a2e57b2c924)
+
+## テレビ朝日
+
+* [「COCOA」の不具合に怒りの声　発覚まで4カ月も…](https://news.tv-asahi.co.jp/news_society/articles/000206162.html)
