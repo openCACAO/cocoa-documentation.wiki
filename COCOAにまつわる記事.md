@@ -39,3 +39,7 @@ WEBや紙媒体で読める記事へのリンク集です。
 ## テレビ朝日
 
 * [「COCOA」の不具合に怒りの声　発覚まで4カ月も…](https://news.tv-asahi.co.jp/news_society/articles/000206162.html)
+
+## 毎日新聞
+
+* [COCOA、グーグル・アップルOS最新仕様に未対応　政府は数カ月放置 \| 毎日新聞](https://mainichi.jp/articles/20210315/k00/00m/020/165000c)
