@@ -46,5 +46,4 @@ WEBや紙媒体で読める記事へのリンク集です。
 
 ## 産経新聞
 
-* 【主張】ココア不具合　あまりにも杜撰な運用だ - 産経ニュース https://www.sankei.com/column/news/210206/clm2102060004-n1.html
-
+* [【主張】ココア不具合　あまりにも杜撰な運用だ \- 産経ニュース](https://www.sankei.com/column/news/210206/clm2102060004-n1.html)
