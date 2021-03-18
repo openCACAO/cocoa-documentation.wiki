@@ -47,3 +47,8 @@ WEBや紙媒体で読める記事へのリンク集です。
 ## 産経新聞
 
 * [【主張】ココア不具合　あまりにも杜撰な運用だ \- 産経ニュース](https://www.sankei.com/column/news/210206/clm2102060004-n1.html)
+
+## ケータイ Watch
+
+* [COCOAで活用されるグーグルとアップルの「接触通知API」、初期版と現在の違いとは \- ケータイ Watch](https://k-tai.watch.impress.co.jp/docs/news/1312543.html)
+
