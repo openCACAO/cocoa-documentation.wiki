@@ -9,6 +9,7 @@
 1. iOS版での通知不具合、Android版でのTEKダウンロードが定期的に行われない場合がある、などの不具合対応が全く行われていない
 
    - ここはかなり細かく[Issues](https://github.com/openCACAO/cocoa-issues/issues)で議論中
+     - → Android版でのTEKダウンロードが定期的に行われない問題は2021−04−21のv1.2.3にて一部の機種を除いて解消された
 
 2. 主要開発者が放棄した[COVID-19Rader オープンソースプロジェクト](https://github.com/Covid-19Radar/Covid19Radar)を今後どうするのか
 
