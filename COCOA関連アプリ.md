@@ -24,7 +24,7 @@
 
   - COVID-19 の接触確認アプリで収集された接触のログ記録(JSON)を解析して接触件数を表示するアプリです
 
-  - https://recommended.qrunch.io/entries/UX02CASVQbDUm9ap
+  - https://recommended.qrunch.io/entries/UX02CASVQbDUm9ap (消滅済み)
 
 - [(iOS)cacaotest(非公式)](https://cacaotest.sakura.ne.jp/) by [えじもじゃ](https://twitter.com/edisonMJsss)さん
 
@@ -40,7 +40,7 @@
 
 - [Swift版COCOA](https://github.com/watanabetoshinori/Covid19Radar/tree/NativeSwift) by [Watanabe Toshinori](https://github.com/watanabetoshinori)さん
 
-  - [接触確認アプリをSwiftに移植する その2](https://recommended.qrunch.io/entries/pZxriCLQctTHpGDl)
+  - [接触確認アプリをSwiftに移植する その2](https://recommended.qrunch.io/entries/pZxriCLQctTHpGDl) (消滅済み)
 
 ## 統計関係
 
